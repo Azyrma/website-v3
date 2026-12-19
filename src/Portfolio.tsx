@@ -74,19 +74,19 @@ const experience = [
     detail: "Building and maintaining RegTech software in Ruby on Rails, Java and Python.",
   },
   {
-    when: "FS25, FS26",
+    when: "Spring 25, Spring 26",
     what: "Teaching Assistant",
     where: "ETH Zürich, D-INFK",
     detail: "Information Retrieval exercise sessions.",
   },
   {
-    when: "FS25 - HS25",
+    when: "Spring 25 - Autumn 25",
     what: "Vice President and Event Manager",
     where: "VIS, ETH CS student association",
     detail: "Vice President of the ~2,500-member association representing ETH's computer science students.",
   },
   {
-    when: "FS25 – present",
+    when: "Spring 25",
     what: "Board Member",
     where: "VIS, ETH CS student association",
     detail: "Board of the ~2,500-member association representing ETH's computer science students.",
